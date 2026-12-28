@@ -37,7 +37,7 @@ All examples are built around the same **streaming-platform project** as the res
 
 | # | Folder | Video topic | What you'll learn | Status |
 |:-:|---|---|---|:-:|
-| 1 | `Part_13_1_Multithreading_Parallelism` | **Doing several things at once** | `Thread`, `Runnable`, `start` vs `run`, daemon threads, thread states, `sleep` and `interrupt` | 🔜 |
+| 1 | `Part_13_1_Multithreading_Parallelism` | **Doing several things at once** | `Thread`, `Runnable`, `start` vs `run`, daemon threads, thread states, `sleep` and `interrupt` | ✅ |
 | 2 | `Part_13_2_Multithreading_Parallelism` | **Let Java manage your threads** | `ExecutorService`, `submit` and `execute`, `Callable`, `Future`, scheduled tasks, thread pools | 🔜 |
 | 3 | `Part_13_3_Multithreading_Parallelism` | **When threads share the same data** | Race conditions, atomic classes, `synchronized`, `ReentrantLock`, `CyclicBarrier` | 🔜 |
 | 4 | `Part_13_4_Multithreading_Parallelism` | **Collections built for many threads** | `ConcurrentHashMap`, the SkipList collections, `CopyOnWriteArrayList`, `LinkedBlockingQueue` | 🔜 |

@@ -42,7 +42,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 3 | `Part_13_3_Multithreading_Parallelism` | **When threads share the same data** | Race conditions, atomic classes, `synchronized`, `ReentrantLock`, `CyclicBarrier` | ✅ |
 | 4 | `Part_13_4_Multithreading_Parallelism` | **Collections built for many threads** | `ConcurrentHashMap`, the SkipList collections, `CopyOnWriteArrayList`, `LinkedBlockingQueue` | ✅ |
 | 5 | `Part_13_5_Multithreading_Parallelism` | **When threads get stuck** | Deadlock, starvation, livelock, race conditions, and always taking locks in the same order | ✅ |
-| 6 | `Part_13_6_Multithreading_Parallelism` | **Speeding up streams with many cores** | `parallelStream`, `forEachOrdered`, the rules of `reduce`, concurrent collectors | 🔜 |
+| 6 | `Part_13_6_Multithreading_Parallelism` | **Speeding up streams with many cores** | `parallelStream`, `forEachOrdered`, the rules of `reduce`, concurrent collectors | ✅ |
 | 7 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.

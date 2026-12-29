@@ -43,7 +43,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 4 | `Part_13_4_Multithreading_Parallelism` | **Collections built for many threads** | `ConcurrentHashMap`, the SkipList collections, `CopyOnWriteArrayList`, `LinkedBlockingQueue` | ✅ |
 | 5 | `Part_13_5_Multithreading_Parallelism` | **When threads get stuck** | Deadlock, starvation, livelock, race conditions, and always taking locks in the same order | ✅ |
 | 6 | `Part_13_6_Multithreading_Parallelism` | **Speeding up streams with many cores** | `parallelStream`, `forEachOrdered`, the rules of `reduce`, concurrent collectors | ✅ |
-| 7 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
+| 7 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | ✅ |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
 
@@ -126,7 +126,7 @@ This repository is **Part 13** of a complete Java SE 17 course. Each part has it
 | 10 | [Data Processing Pipelines](https://github.com/adcwithmounir/Java17_Part_10_Data_Processing_Pipelines) | ✅ |
 | 11 | [Error Handling & i18n](https://github.com/adcwithmounir/Java17_Part_11_Error_Handling_I18n) | ✅ |
 | 12 | [Java Module System (JPMS)](https://github.com/adcwithmounir/Java17_Part_12_Java_Module_System) | ✅ |
-| 13 | [Multithreading & Parallelism](https://github.com/adcwithmounir/Java17_Part_13_Multithreading_Parallelism) | 🚧 |
+| 13 | [Multithreading & Parallelism](https://github.com/adcwithmounir/Java17_Part_13_Multithreading_Parallelism) | ✅ |
 | 14 | File & Stream Operations | 🔜 |
 | 15 | Database Connectivity | 🔜 |
 
